@@ -1,9 +1,9 @@
 {
-  "name": "code-oss-dev",
+  "name": "youcode",
   "version": "1.109.0",
   "distro": "95dae17030071983e9d039a02bca8a9522b9fa2c",
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "YouCode Team"
   },
   "license": "MIT",
   "main": "./out/main.js",
@@ -73,6 +73,7 @@
     "update-build-ts-version": "npm install -D typescript@next && npm install -D @typescript/native-preview && (cd build && npm run typecheck)"
   },
   "dependencies": {
+    "@github/copilot-sdk": "^0.1.16",
     "@anthropic-ai/sandbox-runtime": "0.0.23",
     "@microsoft/1ds-core-js": "^3.2.13",
     "@microsoft/1ds-post-js": "^3.2.13",
@@ -232,10 +233,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/microsoft/vscode.git"
+    "url": "https://github.com/KNIGHTABDO/YouCode.git"
   },
   "bugs": {
-    "url": "https://github.com/microsoft/vscode/issues"
+    "url": "https://github.com/KNIGHTABDO/YouCode/issues"
   },
   "optionalDependencies": {
     "windows-foreground-love": "0.6.1"
